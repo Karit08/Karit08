@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/banner.svg" width="100%" alt="Karla Jiménez - Full Stack Developer and Project Lead" />
+<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/banner_1.svg" width="100%" alt="Karla Jiménez - Full Stack Developer and Project Lead" />
 
 <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50" alt="waving" />
 
