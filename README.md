@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/assets/banner.svg" width="100%" alt="Karla Jiménez - Full Stack Developer and Project Lead" />
+<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/banner.svg" width="100%" alt="Karla Jiménez - Full Stack Developer and Project Lead" />
 
 <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50" alt="waving" />
 
@@ -100,6 +100,6 @@ If you'd like to chat, send me a message on [LinkedIn](https://www.linkedin.com/
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=520&lines=Always+learning%2C+always+growing+%F0%9F%8C%B1;Thanks+for+stopping+by+%F0%9F%92%9C" alt="Always learning, always growing" />
 
-<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/assets/footer.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/footer.svg" width="100%" alt="" />
 
 </div>
