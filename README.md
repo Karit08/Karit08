@@ -1,76 +1,105 @@
-### Welcome to my profile! 😄👋
+<div align="center">
 
-<h2> Hi, I'm Karla Jimenez! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' border-radios='10px' src="https://64.media.tumblr.com/c47fcf68e5fd6d6558d0c1d98a564724/tumblr_n13zd2Y3451rckw67o1_400.gifv" width="350">
+<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/assets/banner.svg" width="100%" alt="Karla Jiménez - Full Stack Developer and Project Lead" />
 
-<p><em>Mechatronics Engineer at <a href="https://upvt.edomex.gob.mx/">Polytechnic Uneversity of the Valley of Toluca </a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>I'm currently a Full Stack Developer in <a href="https://www.oracle.com/mx/education/oracle-next-education/"> ONE </a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+<img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50" alt="waving" />
 
-<!-- [![Twitter: ThaiiBraga](https://img.shields.io/twitter/follow/ThaiiBraga?style=social)](https://twitter.com/ThaiiBraga) -->
-[![Linkedin: Karla JM](https://img.shields.io/badge/-Kar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/karlaijm)](https://www.linkedin.com/in/karlaijm)
-[![GitHub Karit08](https://img.shields.io/github/followers/Karit08?label=follow&style=social)](https://github.com/Karit08)
+<a href="https://github.com/Karit08">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=14B8A6&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Karla+%F0%9F%91%8B;Full+Stack+Developer+%26+Project+Lead+%F0%9F%9A%80;Angular+%E2%80%A2+Ionic+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%98%81%EF%B8%8F;I+build+apps+people+actually+use+%F0%9F%92%9C;Always+learning%2C+always+growing+%F0%9F%8C%B1" alt="Typing animation" />
+</a>
 
+<br/><br/>
 
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
-
-```javascript
-const Karla = {
-  pronouns: "she";
-  code: [Javascript, Typescript, Java, C++,  HTML, CSS];
-  tools: [React, Redux, Node, Express, Sequelize];
- challenge: "I am doing the #100DaysOfCode challenge focused on react and typescript";
- 
-}
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people, I hope you find useful my public repos</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
-
-<div align="left">
-<h3>🧰 Languages and Tools:</h3>
-<div>
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/html5/html5-plain.svg" title="HTML" alt="HTML" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/css3/css3-plain.svg" title="CSS" alt="CSS" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-plain.svg" title="javascript" alt="javascript" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/nodejs/nodejs-plain.svg" title="nodejs" alt="nodejs" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" title="react" alt="react" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/redux/redux-original.svg" title="redux" alt="redux" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/postgresql/postgresql-plain.svg" title="postgresql" alt="postgresql" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/sequelize/sequelize-plain.svg" title="sequelize" alt="sequelize" width="40" height="40" />&nbsp;
-    <img src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/git/git-plain.svg" title="git" alt="git" width="40" height="40" />&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-karlaijm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karlaijm)
+[![GitHub](https://img.shields.io/badge/GitHub-Karit08-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Karit08)
+![Location](https://img.shields.io/badge/📍_Toluca,_México-open_to_relocation-0891B2?style=for-the-badge)
+![Status](https://img.shields.io/badge/💼_Open_to_work-Full_Stack_·_Tech_Lead-0F766E?style=for-the-badge)
 
 </div>
+
+---
+
+## ✨ About me
+
+I started in **Mechatronics Engineering**, fell in love with code through **JavaScript and React**, and today I **lead a development team** building B2B platforms for an insurance broker: two iOS & Android apps in production (**3,400** and **110,909 users**), an admin portal and a REST API running on **Google Cloud**.
+
+I enjoy owning the whole journey: understanding what the client needs ➜ designing it ➜ shipping it to the App Store and Google Play ➜ keeping it fast and secure. 💙
+
+<div align="center">
+
+| 🎓 Mechatronics Engineer | 💻 Software Engineering student | 👩‍💻 Project Lead | 🌱 Lifelong learner |
+|:---:|:---:|:---:|:---:|
+| UPVT | UAS | 1Rocket | AWS · Cisco · MongoDB |
+
 </div>
 
+## 🛠️ My toolbox
 
+<div align="center">
 
-<!--   architecture: ["microservices", "event-driven", "design system pattern"], -->
-<!--   techCommunities: {
-                        coorganizer: "AfroPython",
-                        speaker: "Latinity",
-                        mentor: "RailsGirls POA"
-                      }, -->
-<!--
-**Karit08/Karit08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend & mobile**
 
-Here are some ideas to get you started:
-- 👋 Hi, I’m @Karit08
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://skillicons.dev/icons?i=angular,ionic,ts,js,react,html,css,bootstrap&theme=dark" alt="Frontend skills" />
 
+**Backend & databases**
 
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,postgres,mysql&theme=dark" alt="Backend skills" />
 
-<!---
-Karit08/Karit08 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Cloud & tools**
+
+<img src="https://skillicons.dev/icons?i=gcp,aws,docker,git,github,gitlab,notion,figma&theme=dark" alt="Cloud and tools" />
+
+</div>
+
+## 🚀 What I bring to a team
+
+| | |
+|---|---|
+| 🧭 **Technical leadership** | Scrum sprints, task assignment, and being the bridge between the client and the dev team |
+| ☁️ **Cloud architecture** | Migrated a VM to a serverless setup on Google Cloud (Cloud Run, Docker, Secret Manager) |
+| 🤖 **Applied AI** | Document scanning and data extraction, chat, and onboarding analysis powered by AI |
+| ⚡ **Performance** | Cut the analysis of 200 documents from ~7–13 minutes to ~3–6 seconds with a deterministic parser |
+| 📱 **Mobile products** | Full redesign of a mobile app, published on the App Store and Google Play |
+| 🔐 **Security mindset** | Cisco cybersecurity certifications and OWASP-aligned practices in production APIs |
+
+## 🗺️ My journey
+
+<div align="center">
+
+⚙️ **Mechatronics** ➜ 💡 **JavaScript & React** ➜ 🧩 **Full Stack bootcamps** ➜ 🌱 **Junior at 1Rocket** ➜ 🚀 **Project Lead**
+
+</div>
+
+## 🧪 Side projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 💎 **Jewelry e-commerce** (Generation) | Online store with a custom quote tool: choose the piece, cut and karat to estimate a made-to-order jewel | HTML, CSS, JavaScript, Bootstrap, Java Spring Boot |
+| 🎮 **Andromeda** (Henry) | First platform for independent game developers, with combined filters and sorting to find indie and commercial games | PostgreSQL, Express, React, Node.js |
+
+## 📜 Always learning
+
+- 🎓 Software Engineering at Universidad Autónoma de Sinaloa
+- 🏅 **Cisco** CCST Cybersecurity · **AWS** re/Start · **MongoDB** (RAG apps & data modeling) · **Generation** Building AI apps on AWS
+- 🔭 Exploring LLMs and preparing for a **Google Cloud** certification
+
+<div align="center">
+
+> *"If I don't know something yet, I'll learn it."* 💪
+
+</div>
+
+## 📫 Let's connect
+
+<div align="center">
+
+I'm open to new opportunities as a **Full Stack Developer or Technical Lead**.<br/>
+If you'd like to chat, send me a message on [LinkedIn](https://www.linkedin.com/in/karlaijm). I'd love to hear from you! 😊
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=520&lines=Always+learning%2C+always+growing+%F0%9F%8C%B1;Thanks+for+stopping+by+%F0%9F%92%9C" alt="Always learning, always growing" />
+
+<img src="https://raw.githubusercontent.com/Karit08/Karit08/main/assets/footer.svg" width="100%" alt="" />
+
+</div>
